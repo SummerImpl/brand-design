@@ -1,0 +1,386 @@
+[
+  {
+    "id": "cockpit",
+    "label": "经营驾驶舱",
+    "category": "一级导航",
+    "route": ""
+  },
+  {
+    "id": "performance",
+    "label": "业绩航向",
+    "category": "一级导航",
+    "route": ""
+  },
+  {
+    "id": "analytics",
+    "label": "经营数据分析",
+    "category": "一级导航",
+    "route": ""
+  },
+  {
+    "id": "supply-chain",
+    "label": "供应链",
+    "category": "一级导航",
+    "route": ""
+  },
+  {
+    "id": "data-ops",
+    "label": "数据运维",
+    "category": "一级导航",
+    "route": ""
+  },
+  {
+    "id": "system",
+    "label": "系统管理",
+    "category": "一级导航",
+    "route": ""
+  },
+  {
+    "id": "overview",
+    "label": "CEO 驾驶舱",
+    "category": "经营与分析",
+    "route": "/management/overview"
+  },
+  {
+    "id": "operations",
+    "label": "运营中心驾驶舱",
+    "category": "经营与分析",
+    "route": "/management/operations-cockpit"
+  },
+  {
+    "id": "products",
+    "label": "产品中心驾驶舱",
+    "category": "经营与分析",
+    "route": "/management/product-cockpit"
+  },
+  {
+    "id": "markets",
+    "label": "独立站与多平台",
+    "category": "经营与分析",
+    "route": "/management/multi-platform-cockpit"
+  },
+  {
+    "id": "ownership",
+    "label": "运营责任",
+    "category": "经营与分析",
+    "route": "/management/operating-responsibilities"
+  },
+  {
+    "id": "budget",
+    "label": "目标预算",
+    "category": "经营与分析",
+    "route": "/management/sales-budgets"
+  },
+  {
+    "id": "attainment",
+    "label": "预算达成看板",
+    "category": "经营与分析",
+    "route": "/management/sales-performance"
+  },
+  {
+    "id": "sales-import",
+    "label": "销售业绩数据导入",
+    "category": "经营与分析",
+    "route": "/management/sales-performance-import"
+  },
+  {
+    "id": "efficiency",
+    "label": "产品中心效率分析",
+    "category": "经营与分析",
+    "route": "/analysis/product-efficiency"
+  },
+  {
+    "id": "monthly-sales",
+    "label": "月度销售",
+    "category": "经营与分析",
+    "route": "/sales/monthly-sales"
+  },
+  {
+    "id": "listing-owner",
+    "label": "Listing 负责人",
+    "category": "经营与分析",
+    "route": "/sales/listing-assignments"
+  },
+  {
+    "id": "shipment",
+    "label": "货件",
+    "category": "供应链",
+    "route": "/supply-chain/shipments"
+  },
+  {
+    "id": "booking",
+    "label": "订舱",
+    "category": "供应链",
+    "route": "/supply-chain/bookings"
+  },
+  {
+    "id": "dispatch",
+    "label": "出货记录",
+    "category": "供应链",
+    "route": "/supply-chain/shipment-records"
+  },
+  {
+    "id": "provider",
+    "label": "物流服务商",
+    "category": "供应链",
+    "route": "/supply-chain/providers"
+  },
+  {
+    "id": "freight",
+    "label": "物流费用",
+    "category": "供应链",
+    "route": "/supply-chain/logistics-costs"
+  },
+  {
+    "id": "connections",
+    "label": "平台连接",
+    "category": "数据运维",
+    "route": "/data-ops/connections"
+  },
+  {
+    "id": "sync-plan",
+    "label": "同步计划",
+    "category": "数据运维",
+    "route": "/data-ops/sync-plans"
+  },
+  {
+    "id": "sync-history",
+    "label": "同步记录",
+    "category": "数据运维",
+    "route": "/data-ops/sync-runs"
+  },
+  {
+    "id": "master-data",
+    "label": "主数据",
+    "category": "数据运维",
+    "route": "/data-ops/master-data"
+  },
+  {
+    "id": "quality",
+    "label": "数据质量",
+    "category": "数据运维",
+    "route": "/data-ops/data-quality"
+  },
+  {
+    "id": "outbound",
+    "label": "对外推送",
+    "category": "数据运维",
+    "route": "/data-ops/outbound-deliveries"
+  },
+  {
+    "id": "approval",
+    "label": "飞书审批记录",
+    "category": "数据运维",
+    "route": "/data-ops/feishu-approval-status-records"
+  },
+  {
+    "id": "organization",
+    "label": "用户与组织",
+    "category": "系统管理",
+    "route": "/system/users"
+  },
+  {
+    "id": "spu",
+    "label": "SPU 资料",
+    "category": "系统管理",
+    "route": "/system/spu-info"
+  },
+  {
+    "id": "sku",
+    "label": "SKU 资料",
+    "category": "系统管理",
+    "route": "/system/sku-info"
+  },
+  {
+    "id": "dictionary",
+    "label": "数据字典",
+    "category": "系统管理",
+    "route": "/system/dictionaries"
+  },
+  {
+    "id": "permissions",
+    "label": "角色与权限",
+    "category": "系统管理",
+    "route": "/system/authorization"
+  },
+  {
+    "id": "notifications",
+    "label": "消息记录",
+    "category": "系统管理",
+    "route": "/system/message-deliveries"
+  },
+  {
+    "id": "audit",
+    "label": "审计日志",
+    "category": "系统管理",
+    "route": "/system/audit-logs"
+  },
+  {
+    "id": "search",
+    "label": "搜索",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "filter",
+    "label": "筛选",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "new",
+    "label": "新建",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "edit",
+    "label": "编辑",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "batch-edit",
+    "label": "批量编辑",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "refresh",
+    "label": "刷新",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "import",
+    "label": "导入",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "export",
+    "label": "导出",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "copy",
+    "label": "复制",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "save",
+    "label": "保存",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "delete",
+    "label": "删除",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "detail",
+    "label": "查看详情",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "expand",
+    "label": "全屏",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "sidebar",
+    "label": "收起侧栏",
+    "category": "常用操作",
+    "route": ""
+  },
+  {
+    "id": "account",
+    "label": "个人账号",
+    "category": "界面与反馈",
+    "route": ""
+  },
+  {
+    "id": "language",
+    "label": "切换语言",
+    "category": "界面与反馈",
+    "route": ""
+  },
+  {
+    "id": "light",
+    "label": "浅色模式",
+    "category": "界面与反馈",
+    "route": ""
+  },
+  {
+    "id": "dark",
+    "label": "深色模式",
+    "category": "界面与反馈",
+    "route": ""
+  },
+  {
+    "id": "show",
+    "label": "显示密码",
+    "category": "界面与反馈",
+    "route": ""
+  },
+  {
+    "id": "hide",
+    "label": "隐藏密码",
+    "category": "界面与反馈",
+    "route": ""
+  },
+  {
+    "id": "logout",
+    "label": "退出登录",
+    "category": "界面与反馈",
+    "route": ""
+  },
+  {
+    "id": "close",
+    "label": "关闭",
+    "category": "界面与反馈",
+    "route": ""
+  },
+  {
+    "id": "back",
+    "label": "返回",
+    "category": "界面与反馈",
+    "route": ""
+  },
+  {
+    "id": "more",
+    "label": "更多",
+    "category": "界面与反馈",
+    "route": ""
+  },
+  {
+    "id": "success",
+    "label": "成功",
+    "category": "界面与反馈",
+    "route": ""
+  },
+  {
+    "id": "warning",
+    "label": "警告",
+    "category": "界面与反馈",
+    "route": ""
+  },
+  {
+    "id": "failure",
+    "label": "失败",
+    "category": "界面与反馈",
+    "route": ""
+  },
+  {
+    "id": "info",
+    "label": "提示",
+    "category": "界面与反馈",
+    "route": ""
+  }
+]

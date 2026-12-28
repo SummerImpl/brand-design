@@ -1,0 +1,190 @@
+{
+  "name": "MAXTECH",
+  "scope": "独立设计提案 03",
+  "defaultDirection": "01-tandem",
+  "vision": "打造跨境出海 一流企业",
+  "mission": "创造用户价值，成就员工成长",
+  "identities": [
+    {
+      "name": "并肩",
+      "id": "01-tandem",
+      "symbol": "#2049DF",
+      "accent": "#74B9FF",
+      "wordmark": "#111D35",
+      "dark": "#0B1C43",
+      "reverseAccent": "#86CAFF",
+      "tint": "#EAF0FF",
+      "surface": "#FFFFFF",
+      "loginButton": "#2049DF",
+      "loginButtonText": "#FFFFFF"
+    },
+    {
+      "name": "同舟",
+      "id": "02-current",
+      "symbol": "#00564F",
+      "accent": "#12A997",
+      "wordmark": "#082F30",
+      "dark": "#042F2F",
+      "reverseAccent": "#6BE7C9",
+      "tint": "#E0F4EE",
+      "surface": "#F7FBF9",
+      "loginButton": "#6BE7C9",
+      "loginButtonText": "#082F30"
+    },
+    {
+      "name": "初阳",
+      "id": "03-sunrise",
+      "symbol": "#20211E",
+      "accent": "#FF511D",
+      "wordmark": "#20211E",
+      "dark": "#21211F",
+      "reverseAccent": "#FF6236",
+      "tint": "#F4EEE3",
+      "surface": "#FFFCF6",
+      "loginButton": "#20211E",
+      "loginButtonText": "#FFFFFF"
+    }
+  ],
+  "console": {
+    "direction": "01-tandem",
+    "color": {
+      "primary": "#2049DF",
+      "ink": "#111D35",
+      "muted": "#526176",
+      "canvas": "#F3F6FB",
+      "surface": "#FFFFFF",
+      "border": "#DCE4EE",
+      "controlBorder": "#8492A6",
+      "accent": "#74B9FF",
+      "selected": "#EBF0FF",
+      "focusRing": "#DDE6FF",
+      "states": [
+        {
+          "label": "成功",
+          "example": "已送达",
+          "text": "#106B4E",
+          "bg": "#E5F6EE",
+          "ratio": "5.80"
+        },
+        {
+          "label": "在途",
+          "example": "运输中",
+          "text": "#934B10",
+          "bg": "#FFF1DD",
+          "ratio": "5.80"
+        },
+        {
+          "label": "取消",
+          "example": "已取消",
+          "text": "#B42324",
+          "bg": "#FDECEC",
+          "ratio": "5.73"
+        },
+        {
+          "label": "中性",
+          "example": "草稿",
+          "text": "#526176",
+          "bg": "#EAF0F6",
+          "ratio": "5.49"
+        }
+      ]
+    },
+    "typography": {
+      "family": [
+        "DM Sans",
+        "PingFang SC",
+        "Microsoft YaHei",
+        "system-ui",
+        "sans-serif"
+      ],
+      "numeric": "tabular-nums",
+      "levels": [
+        {
+          "role": "品牌主张",
+          "example": "创造用户价值",
+          "fontSize": 48,
+          "lineHeight": 66,
+          "fontWeight": 700
+        },
+        {
+          "role": "登录标题",
+          "example": "欢迎回来",
+          "fontSize": 34,
+          "lineHeight": 46,
+          "fontWeight": 700
+        },
+        {
+          "role": "页面标题",
+          "example": "物流运单",
+          "fontSize": 26,
+          "lineHeight": 36,
+          "fontWeight": 700
+        },
+        {
+          "role": "区块标题",
+          "example": "运输信息",
+          "fontSize": 20,
+          "lineHeight": 28,
+          "fontWeight": 600
+        },
+        {
+          "role": "表单标签",
+          "example": "物流单号 / 订舱号",
+          "fontSize": 15,
+          "lineHeight": 22,
+          "fontWeight": 600
+        },
+        {
+          "role": "表格与正文",
+          "example": "盐田 → 洛杉矶 · 冬季补货",
+          "fontSize": 14,
+          "lineHeight": 22,
+          "fontWeight": 400
+        },
+        {
+          "role": "辅助说明",
+          "example": "更新时间  2026-12-20 20:30:00",
+          "fontSize": 13,
+          "lineHeight": 20,
+          "fontWeight": 400
+        }
+      ]
+    },
+    "dimensionsPx": {
+      "logoMinWidth": 132,
+      "symbolMinSize": 16,
+      "spacing": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        32,
+        40,
+        48
+      ],
+      "radius": {
+        "field": 6,
+        "panel": 10,
+        "dialog": 14
+      },
+      "height": {
+        "field": 40,
+        "login": 52,
+        "mobile": 48,
+        "tableHeader": 44,
+        "tableRowMin": 50
+      },
+      "layout": {
+        "topBarHeight": 68,
+        "sidebarWidth": 208,
+        "desktopInset": 24,
+        "sectionGap": 16,
+        "labelGap": 8,
+        "loginColumn": 416,
+        "dialogMaxWidth": 808
+      }
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "direction": "01-tandem",
+  "color": {
+    "primary": "#2049DF",
+    "ink": "#111D35",
+    "muted": "#526176",
+    "canvas": "#F3F6FB",
+    "surface": "#FFFFFF",
+    "border": "#DCE4EE",
+    "controlBorder": "#8492A6",
+    "accent": "#74B9FF",
+    "selected": "#EBF0FF",
+    "focusRing": "#DDE6FF",
+    "states": [
+      {
+        "label": "成功",
+        "example": "已送达",
+        "text": "#106B4E",
+        "bg": "#E5F6EE",
+        "ratio": "5.80"
+      },
+      {
+        "label": "在途",
+        "example": "运输中",
+        "text": "#934B10",
+        "bg": "#FFF1DD",
+        "ratio": "5.80"
+      },
+      {
+        "label": "取消",
+        "example": "已取消",
+        "text": "#B42324",
+        "bg": "#FDECEC",
+        "ratio": "5.73"
+      },
+      {
+        "label": "中性",
+        "example": "草稿",
+        "text": "#526176",
+        "bg": "#EAF0F6",
+        "ratio": "5.49"
+      }
+    ],
+    "dark": {
+      "canvas": "#08162F",
+      "surface": "#102343",
+      "ink": "#EDF4FF",
+      "muted": "#B2C6E5",
+      "border": "#2D4368",
+      "focus": "#8AB9FF"
+    }
+  },
+  "typography": {
+    "family": [
+      "DM Sans",
+      "PingFang SC",
+      "Microsoft YaHei",
+      "system-ui",
+      "sans-serif"
+    ],
+    "numeric": "tabular-nums",
+    "levels": [
+      {
+        "role": "品牌主张",
+        "example": "创造用户价值",
+        "fontSize": 48,
+        "lineHeight": 66,
+        "fontWeight": 700
+      },
+      {
+        "role": "登录标题",
+        "example": "欢迎回来",
+        "fontSize": 34,
+        "lineHeight": 46,
+        "fontWeight": 700
+      },
+      {
+        "role": "页面标题",
+        "example": "物流运单",
+        "fontSize": 26,
+        "lineHeight": 36,
+        "fontWeight": 700
+      },
+      {
+        "role": "区块标题",
+        "example": "运输信息",
+        "fontSize": 20,
+        "lineHeight": 28,
+        "fontWeight": 600
+      },
+      {
+        "role": "表单标签",
+        "example": "物流单号 / 订舱号",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "fontWeight": 500
+      },
+      {
+        "role": "单行输入与选项",
+        "example": "美西补货 04",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "fontWeight": 400
+      },
+      {
+        "role": "业务按钮",
+        "example": "新建运单",
+        "fontSize": 14,
+        "lineHeight": 20,
+        "fontWeight": 500
+      },
+      {
+        "role": "表格与正文",
+        "example": "盐田 → 洛杉矶 · 冬季补货",
+        "fontSize": 14,
+        "lineHeight": 22,
+        "fontWeight": 400
+      },
+      {
+        "role": "辅助说明",
+        "example": "更新时间  2026-12-20 20:30:00",
+        "fontSize": 13,
+        "lineHeight": 20,
+        "fontWeight": 400
+      }
+    ]
+  },
+  "dimensionsPx": {
+    "logoMinWidth": 132,
+    "symbolMinSize": 16,
+    "spacing": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      32,
+      40,
+      48
+    ],
+    "radius": {
+      "field": 6,
+      "panel": 10,
+      "dialog": 14
+    },
+    "height": {
+      "field": 32,
+      "login": 52,
+      "mobile": 48,
+      "tableHeader": 44,
+      "tableRowMin": 50,
+      "inlineAction": 32,
+      "button": 32,
+      "control": 32,
+      "switchTrack": 20,
+      "switchRow": 32
+    },
+    "layout": {
+      "topBarHeight": 68,
+      "sidebarWidth": 208,
+      "desktopInset": 24,
+      "sectionGap": 16,
+      "labelGap": 8,
+      "loginColumn": 416,
+      "dialogMaxWidth": 808,
+      "collapsedRail": 64,
+      "tabBar": 42,
+      "shippingDialog": 760,
+      "shipmentDetail": 620,
+      "batchDialog": 808,
+      "dialogHeader": 70,
+      "dialogFooter": 74,
+      "dialogInset": 24,
+      "fieldGap": 24,
+      "formRowGap": 16,
+      "contentTopGap": 16
+    },
+    "control": {
+      "fontSize": 14,
+      "buttonFontWeight": 500,
+      "horizontalPadding": 12,
+      "radius": 6,
+      "iconSize": 16,
+      "iconGap": 6,
+      "buttonGap": 8,
+      "cssVariable": "--cip-control-height",
+      "lineHeight": 20,
+      "labelFontWeight": 500,
+      "inputFontWeight": 400,
+      "fontSizeVariable": "--cip-control-font-size",
+      "lineHeightVariable": "--cip-control-line-height"
+    }
+  },
+  "scope": "MAXTECH Console 设计提案，单位 px，未接入产品",
+  "chart": {
+    "actual": "solid bar",
+    "budget": "dashed line with open dots",
+    "currency": "CNY",
+    "displayUnit": "万元",
+    "zeroBudgetRate": "—"
+  },
+  "form": {
+    "labelPosition": "left",
+    "labelAlign": "right",
+    "verticalAlign": "center",
+    "labelSuffix": "",
+    "filterLabelWidth": "auto",
+    "editLabelWidth": "同列等宽，按最长标签确定",
+    "feedback": "控件下方，与输入框左边缘对齐",
+    "wrap": "空间不足时按字段整体换行，再转为单列上标签",
+    "topLabel": [
+      "登录",
+      "注册",
+      "备注",
+      "长文本",
+      "富文本",
+      "窄容器"
+    ]
+  },
+  "navigation": {
+    "repeatMenuTitle": false,
+    "location": "面包屑或当前标签",
+    "actions": "并入对应业务操作区",
+    "total": "分页区",
+    "keepTitles": [
+      "对象名称",
+      "弹窗与抽屉标题",
+      "窄屏唯一定位信息"
+    ]
+  },
+  "pagination": {
+    "placement": "bottom-end",
+    "barHeightPx": 56,
+    "fixedOutsideTableScroll": true,
+    "layout": [
+      "total",
+      "prev",
+      "pager",
+      "next",
+      "sizes"
+    ],
+    "defaultPageSize": 20,
+    "pageSizes": [
+      20,
+      50,
+      100
+    ],
+    "total": {
+      "fontSizePx": 14,
+      "color": "muted"
+    },
+    "groupGapPx": 16,
+    "pageGapPx": 4,
+    "buttonSizePx": 32,
+    "buttonBorder": "none",
+    "active": {
+      "text": "primary",
+      "background": "selected",
+      "fontWeight": 600
+    },
+    "jumper": "默认隐藏，仅在大量跨页定位时提供",
+    "compact": {
+      "layout": [
+        "total",
+        "prev",
+        "current / pages",
+        "next"
+      ],
+      "buttonSizePx": 48,
+      "pageGapPx": 8
+    }
+  }
+}
