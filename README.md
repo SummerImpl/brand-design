@@ -4,6 +4,10 @@
 
 ## 设计与评审入口
 
+[数据分析页品牌设计规范 V1.0](MAXTECH-System/standards/analytics-design.md) · [六页版式与验收示例 PDF](MAXTECH-System/standards/MAXTECH-Analytics.pdf)
+
+经营看板和异常明细以 V1.0 为设计基线，沿用 CIP 品牌、共享控件和界面密度。先明确使用者和核心判断，再安排异常、比较依据与明细入口。具体页面的角色、布局和交互在实施前确认。
+
 [弹窗、抽屉与页面交互规范](MAXTECH-System/standards/interaction-patterns.md) · [五页速查 PDF](MAXTECH-System/standards/MAXTECH-Interaction.pdf)
 
 先判断任务是否复杂、是否需要同时操作原页面，再选择页内操作、居中弹窗、右侧抽屉或独立页面。同一任务沿用同一种打开和返回方式。
