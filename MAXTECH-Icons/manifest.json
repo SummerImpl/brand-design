@@ -103,7 +103,7 @@
   },
   {
     "id": "shipment",
-    "label": "货件",
+    "label": "物流运单",
     "category": "供应链",
     "route": "/supply-chain/shipments"
   },

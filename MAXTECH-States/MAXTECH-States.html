@@ -19,7 +19,55 @@ button:hover:not(:disabled),.btn:hover,select:hover{border-color:var(--blue);col
 @media(max-width:760px){.grid{grid-template-columns:1fr}.tiles{order:1}.tile{padding:9px 4px 13px;font-size:13px}.intro{padding:18px 0}.intro h1{font-size:22px}.hero img{width:225px;margin:0 auto 8px}.stage,.guide,.deck{padding:16px}.fakehead{padding:10px;font-size:13px}.mast{gap:9px}.brand img{width:128px}.brand{gap:10px;font-size:14px}.brand .sep,.brand span:last-child{display:none}.downloads{margin-top:14px}.tabs{width:100%}.tabs button{flex:1;padding:6px}.stage{min-height:0}.helper{padding:16px 0}.tile[aria-pressed=true]::after{top:6px;right:6px;width:6px;height:6px}h2{font-size:19px}}
 @media(max-width:430px){.mast button{padding:6px 9px;font-size:13px}.hero,.info{padding:13px}.hero img{width:187px}.downloads a{padding:7px 9px;font-size:13px}.intro p{font-size:13px}.downloads{gap:6px}.center img{width:220px}}
 @media(max-width:325px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.fakehead{grid-template-columns:1fr}.tabs{flex-direction:column;align-items:stretch}}
-.transit{background:var(--active);color:var(--blue)}@media(max-width:520px){.fakehead .badge{padding:4px 5px;gap:4px}.fakehead .badge svg{width:13px;height:13px}.fakehead{grid-template-columns:1.65fr .92fr 1fr}}@media(max-width:325px){.fakehead{grid-template-columns:1fr}}.compactBody{padding:20px 24px 30px}.compactBody .fakehead{padding:16px 20px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.pair h3{margin:0}.pair p{margin-top:10px}.pair .downloads{max-width:285px}#notice{display:flex;align-items:center;gap:9px;min-height:28px;color:var(--fg);font-weight:600}.tabs{flex-wrap:nowrap}.tabs button{min-width:0}.row>*{min-width:0}body{font-variant-numeric:tabular-nums}button,a{-webkit-tap-highlight-color:transparent}@media(max-width:760px){.pair{grid-template-columns:1fr}.compactBody{padding:14px}.compactBody .fakehead{padding:12px 8px}.tabs button{font-size:13px}.brand img{width:116px}}
+@media(max-width:520px){.fakehead .badge{padding:4px 5px;gap:4px}.fakehead .badge svg{width:13px;height:13px}.fakehead{grid-template-columns:1.65fr .92fr 1fr}}@media(max-width:325px){.fakehead{grid-template-columns:1fr}}.compactBody{padding:20px 24px 30px}.compactBody .fakehead{padding:16px 20px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.pair h3{margin:0}.pair p{margin-top:10px}.pair .downloads{max-width:285px}#notice{display:flex;align-items:center;gap:9px;min-height:28px;color:var(--fg);font-weight:600}.tabs{flex-wrap:nowrap}.tabs button{min-width:0}.row>*{min-width:0}body{font-variant-numeric:tabular-nums}button,a{-webkit-tap-highlight-color:transparent}@media(max-width:760px){.pair{grid-template-columns:1fr}.compactBody{padding:14px}.compactBody .fakehead{padding:12px 8px}.tabs button{font-size:13px}.brand img{width:116px}}
+
+/* MAXTECH 语义色起点 */
+:root{
+  --cip-color-action:#2049DF;
+  --cip-color-action-hover:#1639BF;
+  --cip-color-navigation:#193DAE;
+  --cip-color-selected:#EBF0FF;
+  --cip-color-link:#1756AA;
+  --cip-color-data:#365ECC;
+  --cip-color-variance:#934B10;
+  --cip-color-variance-bg:#FFF1DD;
+  --cip-color-success:#106B4E;
+  --cip-color-success-bg:#E5F6EE;
+  --cip-color-transit:#934B10;
+  --cip-color-transit-bg:#FFF1DD;
+  --cip-color-cancelled:#B42324;
+  --cip-color-cancelled-bg:#FDECEC;
+  --cip-color-neutral:#526176;
+  --cip-color-neutral-bg:#EAF0F6;
+}
+.dark{
+  --cip-color-action:#2049DF;
+  --cip-color-action-hover:#1639BF;
+  --cip-color-navigation:#A8CEFF;
+  --cip-color-selected:#1A3971;
+  --cip-color-link:#9DCBFF;
+  --cip-color-data:#82B6FF;
+  --cip-color-variance:#FFCB8B;
+  --cip-color-variance-bg:#493019;
+  --cip-color-success:#89EDD1;
+  --cip-color-success-bg:#133E46;
+  --cip-color-transit:#FFCB8B;
+  --cip-color-transit-bg:#493019;
+  --cip-color-cancelled:#FFAEAF;
+  --cip-color-cancelled-bg:#50252F;
+  --cip-color-neutral:#C5D5ED;
+  --cip-color-neutral-bg:#203657;
+}
+/* MAXTECH 语义色终点 */
+
+body,body.dark{--blue:var(--cip-color-link);--active:var(--cip-color-selected);--green:var(--cip-color-success);--pale:var(--cip-color-success-bg);--orange:var(--cip-color-transit);--sand:var(--cip-color-transit-bg)}
+.badge.transit{background:var(--cip-color-transit-bg);color:var(--cip-color-transit)}
+.tabs button[aria-pressed=true],.tile[aria-pressed=true]{color:var(--cip-color-navigation)}
+button.primary,.btn.primary{background:var(--cip-color-action);border-color:var(--cip-color-action)}
+button.primary:hover:not(:disabled),.btn.primary:hover{background:var(--cip-color-action-hover);color:white}
+#screen .row{flex-wrap:wrap}
+#screen .explain{color:var(--muted);line-height:1.65;margin-block:1em}
+
 </style>
 <a class="skip" href="#main">跳至预览</a>
 <header><div class="wrap row between mast"><div class="row brand"><img width="155" height="30" id="logo" alt="MAXTECH"><span class="sep"></span><span>品牌设计库</span></div><div class="row"><button id="motion"></button><button id="theme"></button></div></div></header>
@@ -74,13 +122,34 @@ switch(next){
 case 'empty':html=heading('物流运单')+table()+center(button(icons.new+'新建运单','draft'));break;
 case 'search':html=heading('物流运单',hint('筛选条件　物流名称含「北欧补货」'))+table()+center(button('清除筛选','list'));break;
 case 'loading':html=heading('物流运单',hint('正在查询…'))+table()+center('',true);timer=setTimeout(()=>show('list'),3500);break;
-case 'access':html=center(button('重新获取权限','checking')+button('退出登录','signedout',false));break;
-case 'checking':html=heading('正在重新获取权限…')+'<p>正在核对当前账号的可用菜单。</p>';timer=setTimeout(()=>show('access'),1500);break;
+case 'access':html=center(button('重新获取权限','checking')+button('退出登录','signedout',false)+button('模拟权限服务异常','authError',false));break;
+case 'checking':html=heading('正在重新获取权限…')+'<p>正在核对当前账号的可用菜单。</p>';timer=setTimeout(()=>show('access',true),1500);break;
 case 'signedout':html=heading('已退出示例账号')+'<p>正式系统在此返回登录页。演示不会更改你的登录状态。</p>';break;
 case 'missing':html=center(button('返回可访问页面','list'));break;
-case 'failed':html=heading('物流运单',hint('筛选条件　目的地为美国'))+table()+center(button(icons.refresh+'重新加载','retry'));break;
-case 'retry':html=heading('物流运单',hint('筛选条件　目的地为美国'))+table()+button('正在重新加载…');timer=setTimeout(()=>show('filtered'),1500);break;
-case 'draft':html=heading('新建运单',hint('预填示例，仅演示提交反馈'))+table([['盐田 → 洛杉矶 · 美西补货 04','美国','待创建']])+'<br><div class="row">'+button('创建运单','sending')+button('取消','empty',false)+'</div>';break;
+case 'failed':html=heading('物流运单',hint('筛选条件　目的地为美国'))+table()+center(button(icons.refresh+'重新加载','retry')+button('模拟刷新失败','stale',false)+button('模拟部分数据','incomplete',false));break;
+case 'retry':html=heading('物流运单',hint('筛选条件　目的地为美国'))+table()+button('正在重新加载…');timer=setTimeout(()=>show('filtered',true),1500);break;
+case 'draft':html=heading('新建运单',hint('预填示例，仅演示提交反馈'))+table([['盐田 → 洛杉矶 · 美西补货 04','美国','待创建']])+'<br><div class="row">'+button('创建运单','sending')+button('取消','empty',false)+button('模拟提交超时','uncertain',false)+'</div>';break;
+case 'uncertain':
+ guide='保留草稿和原请求标识。超时后先查原请求，确认未创建且允许安全重试时才重新提交。';
+ html=heading('创建结果待核对',tag('请求超时',true))+'<p class="explain">美西补货 04 的提交没有收到回执。已保留输入，请先核对，避免重复创建。</p>'+button('核对创建结果','checkingOrder');
+ break;
+case 'checkingOrder':
+ guide='本例模拟查询原请求并确认已创建。仍未查明时保持待核对，提供人工核对入口。';
+ html=heading('正在核对原请求')+button('核对中…');
+ timer=setTimeout(()=>show('success',true),1400);
+ break;
+case 'authError':
+ guide='无法确认权限时暂停展示受限数据。不能据此判定账号无权。此例重新获取后确认无可用菜单。';
+ html=heading('暂时无法获取权限')+'<p class="explain">当前账号的权限尚未确认。请检查网络连接后重试。</p>'+button('重新获取权限','checking');
+ break;
+case 'stale':
+ guide='上次成功结果仍属于相同账号和筛选范围。权限不明确或已失效时清空敏感数据。';
+ html=heading('物流运单',tag('刷新失败',true))+'<p class="explain">目的地为美国。以下为上次成功查询的结果，更新于 2026-12-20 20:30:00。请刷新后再处理。</p>'+table(sample.slice(0,1))+button('重新加载','retry');
+ break;
+case 'incomplete':
+ guide='结果不完整时标注影响范围，暂停全量操作，不推算总数。';
+ html=heading('物流运单',tag('数据不完整',true))+'<p class="explain">目的地为美国。美国西部站点已加载，东部站点暂不可用。当前仅展示已返回的运单。</p>'+table(sample.slice(0,1))+button('重新加载全部站点','retry');
+ break;
 case 'sending':html=heading('新建运单')+center(button('正在创建…'),true);timer=setTimeout(()=>show('success'),2600);break;
 case 'success':html=heading('物流运单',tag('创建成功'))+table(sample.slice(0,1))+'<div class="center loading">'+asset(next)+'<h2>'+s[1]+'</h2><p>'+s[2]+'</p>'+button('查看运单','detail')+'</div>';break;
 case 'detail':html=heading('运单详情',button('返回列表','list',false))+table(sample.slice(0,1));break;

@@ -1,5 +1,10 @@
 MAXTECH  /  品牌及 Console 设计提案 03
 
+使用范围
+本目录确定并肩标志、主视觉和字体。第 9–16 页含早期界面示例，对应的 PNG、SVG 和 spec/MAXTECH-tokens.json 中的 console 参数仅供回看，不代表实际产品或验收标准。
+历史稿的桌面控件 40 px、表格行高 50 px、顶栏 68 px 已由当前标准档的 32、48、52 px 取代。手机控件标准档 40 px，触控区至少 48 × 48 px。
+当前规则请查 ../MAXTECH-System/standards/brand-spec.md 与 MAXTECH-design-tokens.json。
+
 先看 MAXTECH-Brand-Guide.pdf。画板统一采用 1600 × 1000 的桌面比例。
 第 1 页    三种品牌方向对比
 第 2–7 页  01 并肩、02 同舟、03 初阳的品牌板和登录页

@@ -17,28 +17,48 @@
         "example": "已送达",
         "text": "#106B4E",
         "bg": "#E5F6EE",
-        "ratio": "5.80"
+        "ratio": "5.80",
+        "role": "success",
+        "dark": {
+          "text": "#89EDD1",
+          "bg": "#133E46"
+        }
       },
       {
         "label": "在途",
         "example": "运输中",
         "text": "#934B10",
         "bg": "#FFF1DD",
-        "ratio": "5.80"
+        "ratio": "5.80",
+        "role": "transit",
+        "dark": {
+          "text": "#FFCB8B",
+          "bg": "#493019"
+        }
       },
       {
         "label": "取消",
         "example": "已取消",
         "text": "#B42324",
         "bg": "#FDECEC",
-        "ratio": "5.73"
+        "ratio": "5.73",
+        "role": "cancelled",
+        "dark": {
+          "text": "#FFAEAF",
+          "bg": "#50252F"
+        }
       },
       {
         "label": "中性",
         "example": "草稿",
         "text": "#526176",
         "bg": "#EAF0F6",
-        "ratio": "5.49"
+        "ratio": "5.49",
+        "role": "neutral",
+        "dark": {
+          "text": "#C5D5ED",
+          "bg": "#203657"
+        }
       }
     ],
     "dark": {
@@ -47,8 +67,20 @@
       "ink": "#EDF4FF",
       "muted": "#B2C6E5",
       "border": "#2D4368",
-      "focus": "#8AB9FF"
-    }
+      "focus": "#8AB9FF",
+      "navigation": "#A8CEFF",
+      "selected": "#1A3971",
+      "link": "#9DCBFF",
+      "data": "#82B6FF",
+      "variance": "#FFCB8B",
+      "varianceBg": "#493019"
+    },
+    "primaryHover": "#1639BF",
+    "navigation": "#193DAE",
+    "link": "#1756AA",
+    "data": "#365ECC",
+    "variance": "#934B10",
+    "varianceBg": "#FFF1DD"
   },
   "typography": {
     "family": [
@@ -587,5 +619,32 @@
       "safeAreaBottom": "env(safe-area-inset-bottom, 0px)",
       "description": "上下使用同一档位值，底部安全区只在页面容器加一次。表体使用剩余高度，分页和底部操作独立保留。"
     }
+  },
+  "colorUsage": {
+    "primary": "每个任务的主操作。只用实心强调最重要的下一步。",
+    "navigation": "当前位置、选中菜单、页签和页码。配合选中底或下划线。",
+    "link": "前往详情、口径、相关对象。悬停和键盘聚焦时提供下划线。",
+    "data": "核心指标与实际值数据系列。普通数字使用正文色。",
+    "variance": "已知可比较基准下的不利差额，必须标明方向、时期和依据。不可推断业务告警。"
+  },
+  "terminology": {
+    "shipment": {
+      "label": "物流运单",
+      "shortLabel": "运单",
+      "route": "/supply-chain/shipments",
+      "identifier": "Shipment ID",
+      "scope": "同一模块的菜单、页签、入口及标题。上游货件、字段、编号、接口和权限编码保持原意。"
+    }
+  },
+  "shipmentStatus": {
+    "已交承运商": "transit",
+    "运输中": "transit",
+    "清关中": "transit",
+    "已送达": "success",
+    "已上架": "success",
+    "已取消": "cancelled",
+    "待就绪": "neutral",
+    "草稿": "neutral",
+    "unknown": "neutral"
   }
 }

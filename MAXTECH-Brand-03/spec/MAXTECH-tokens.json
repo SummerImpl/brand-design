@@ -1,6 +1,6 @@
 {
   "name": "MAXTECH",
-  "scope": "独立设计提案 03",
+  "scope": "品牌识别与历史样稿。console 中的界面尺寸仅用于回看，业务界面按当前设计系统实施。",
   "defaultDirection": "01-tandem",
   "vision": "打造跨境出海 一流企业",
   "mission": "创造用户价值，成就员工成长",
@@ -185,6 +185,8 @@
         "loginColumn": 416,
         "dialogMaxWidth": 808
       }
-    }
-  }
+    },
+    "usage": "历史参考，禁止作为新页面的组件参数。"
+  },
+  "currentSystem": "../../MAXTECH-System/standards/MAXTECH-design-tokens.json"
 }

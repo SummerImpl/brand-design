@@ -63,8 +63,6 @@ tbody tr:hover{background:#f6f9ff}
 #space .detail span,.numbers button span{padding:0;border:0;background:none}
 .chip{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;font-size:calc(var(--bodyFont) - 1px);font-weight:500;line-height:20px;background:#eaf0f6;color:#526176;border-radius:6px}
 .chip:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
-.warn{color:#934b10;background:#fff1dd}
-.good{color:#106b4e;background:#e5f6ee}
 #empty{text-align:center;padding:32px;color:var(--muted)}
 .pager{justify-content:flex-end;gap:16px;min-height:var(--pager);border-top:1px solid var(--edge);flex-wrap:wrap;color:var(--muted);flex:none}
 .numbers,#pages{gap:4px}
@@ -125,6 +123,56 @@ article footer{display:flex;align-items:center;justify-content:space-between;gap
 @media(max-width:235px){.tools{padding-inline:2px}.options[aria-label="预览设备"]{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mast{flex-wrap:wrap;padding-block:4px}.mast img{width:112px}}
 @media(max-width:259px){[data-kind=phone] .mast img{display:none}[data-kind=phone] .sample{display:block}}
 [data-kind=desktop] th:nth-child(8){width:11.5%}[data-kind=desktop] th:last-child{width:7%}[data-kind=desktop] .chip{white-space:nowrap}
+
+/* MAXTECH 语义色起点 */
+:root{
+  --cip-color-action:#2049DF;
+  --cip-color-action-hover:#1639BF;
+  --cip-color-navigation:#193DAE;
+  --cip-color-selected:#EBF0FF;
+  --cip-color-link:#1756AA;
+  --cip-color-data:#365ECC;
+  --cip-color-variance:#934B10;
+  --cip-color-variance-bg:#FFF1DD;
+  --cip-color-success:#106B4E;
+  --cip-color-success-bg:#E5F6EE;
+  --cip-color-transit:#934B10;
+  --cip-color-transit-bg:#FFF1DD;
+  --cip-color-cancelled:#B42324;
+  --cip-color-cancelled-bg:#FDECEC;
+  --cip-color-neutral:#526176;
+  --cip-color-neutral-bg:#EAF0F6;
+}
+.dark{
+  --cip-color-action:#2049DF;
+  --cip-color-action-hover:#1639BF;
+  --cip-color-navigation:#A8CEFF;
+  --cip-color-selected:#1A3971;
+  --cip-color-link:#9DCBFF;
+  --cip-color-data:#82B6FF;
+  --cip-color-variance:#FFCB8B;
+  --cip-color-variance-bg:#493019;
+  --cip-color-success:#89EDD1;
+  --cip-color-success-bg:#133E46;
+  --cip-color-transit:#FFCB8B;
+  --cip-color-transit-bg:#493019;
+  --cip-color-cancelled:#FFAEAF;
+  --cip-color-cancelled-bg:#50252F;
+  --cip-color-neutral:#C5D5ED;
+  --cip-color-neutral-bg:#203657;
+}
+/* MAXTECH 语义色终点 */
+
+:root{--blue:var(--cip-color-action);--tint:var(--cip-color-selected)}
+#space button:not(.primary){color:var(--cip-color-link)}
+#space .numbers button[aria-current] span{color:var(--cip-color-navigation)}
+#space button.primary:hover span{background:var(--cip-color-action-hover)}
+#empty button:is(:focus-visible,:hover){text-decoration:underline}
+.chip.success{color:var(--cip-color-success);background:var(--cip-color-success-bg)}
+.chip.transit{color:var(--cip-color-transit);background:var(--cip-color-transit-bg)}
+.chip.cancelled{color:var(--cip-color-cancelled);background:var(--cip-color-cancelled-bg)}
+.chip.neutral{color:var(--cip-color-neutral);background:var(--cip-color-neutral-bg)}
+
 </style></head>
 <body>
 <header class="tools">
@@ -146,7 +194,7 @@ article footer{display:flex;align-items:center;justify-content:space-between;gap
  </form>
  <div id="list" tabindex="0" role="region" aria-label="运单明细，可上下滚动">
  <table><thead><tr><th>物流名称</th><th class="extra">负责人</th><th class="extra">物流商</th><th>站点</th><th class="extra">渠道</th><th>Shipment ID</th><th>件数</th><th>状态</th><th>操作</th></tr></thead><tbody></tbody></table>
- <div id="cards"></div><p id="empty" hidden>没有匹配的运单，请调整关键词或重置筛选。</p>
+ <div id="cards"></div><div id="empty" role="status" hidden>没有匹配的运单。请调整关键词或状态。 <button type="reset" form="filters"><span>清除筛选</span></button></div>
  </div>
  <div class="pager" role="navigation" aria-label="运单分页">
  <output id="total"></output><div class="numbers"><button id="prev" aria-label="上一页"><span>‹</span></button><div id="pages"></div><button id="next" aria-label="下一页"><span>›</span></button></div>
@@ -666,6 +714,7 @@ function pages(){
   $('pages').append(button);
  }
 }
+const shipmentStatus={"已交承运商":"transit","运输中":"transit","清关中":"transit","已送达":"success","已上架":"success","已取消":"cancelled","待就绪":"neutral","草稿":"neutral","unknown":"neutral"};
 function show(page){
  current=page;
  const size=Number($('size').value);
@@ -675,7 +724,9 @@ function show(page){
   const detail=action('详情',()=>details(row));
   detail.className='detail';
   detail.setAttribute('aria-label','查看详情 '+row[0]);
-  const status=make('span',row[7],'chip '+(['已上架','已送达'].includes(row[7])?'good':row[7]==='待就绪'?'':'warn'));
+  const known=Object.prototype.hasOwnProperty.call(shipmentStatus,row[7]) && row[7]!=='unknown';
+  const label=known?row[7]:(row[7]?'未知状态（'+row[7]+'）':'状态未记录');
+  const status=make('span',label,'chip '+(known?shipmentStatus[row[7]]:shipmentStatus.unknown));
   if(kind==='phone'){
    const card=make('article'),foot=make('footer');
    foot.append(status,detail);
@@ -742,7 +793,7 @@ $('filters').onsubmit=e=>{
  results=data.filter(row=>(!status||row[7]===status)&&[0,1,5].some(i=>row[i].toLowerCase().includes(term)));
  show(1);
 };
-$('filters').onreset=()=>{results=data;show(1)};
+$('filters').onreset=()=>{results=data;show(1);$('term').focus()};
 $('size').onchange=()=>show(1);
 $('prev').onclick=()=>show(current-1);
 $('next').onclick=()=>show(current+1);
