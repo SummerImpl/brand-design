@@ -198,6 +198,12 @@
       "labelGap": 8,
       "loginColumn": 416,
       "dialogMaxWidth": 808,
+      "dialogSmall": 420,
+      "dialogStandard": 600,
+      "drawerSmall": 480,
+      "drawerStandard": 620,
+      "drawerLarge": 800,
+      "dialogViewportGapMin": 12,
       "collapsedRail": 52,
       "tabBar": 36,
       "shippingDialog": 760,
@@ -646,5 +652,29 @@
     "待就绪": "neutral",
     "草稿": "neutral",
     "unknown": "neutral"
+  },
+  "interaction": {
+    "guide": "interaction-patterns.md",
+    "modalDepthMax": 1,
+    "dialog": {
+      "placement": "center",
+      "sizeRefs": [
+        "dialogSmall",
+        "dialogStandard",
+        "dialogMaxWidth"
+      ]
+    },
+    "drawer": {
+      "placement": "right",
+      "sizeRefs": [
+        "drawerSmall",
+        "drawerStandard",
+        "drawerLarge"
+      ]
+    },
+    "sizeSource": "dimensionsPx.layout",
+    "sizeRule": "按内容选择最小合适的宽度上限，受当前可用空间约束。密度只调整内部控件和留白。",
+    "exceptions": "shippingDialog 仅适用于新建运单。shipmentDetail、batchDialog 沿用 drawerStandard、dialogMaxWidth。",
+    "narrow": "手机短确认居中，表单及详情全屏，保留对象与返回路径。"
   }
 }

@@ -4,6 +4,10 @@
 
 ## 设计与评审入口
 
+[弹窗、抽屉与页面交互规范](MAXTECH-System/standards/interaction-patterns.md) · [五页速查 PDF](MAXTECH-System/standards/MAXTECH-Interaction.pdf)
+
+先判断任务是否复杂、是否需要同时操作原页面，再选择页内操作、居中弹窗、右侧抽屉或独立页面。同一任务沿用同一种打开和返回方式。
+
 [品牌应用规则](MAXTECH-System/standards/brand-spec.md) · [语义颜色与密度参数](MAXTECH-System/standards/MAXTECH-design-tokens.json) · [异常与恢复演示](MAXTECH-States/MAXTECH-States.html#demo/failed)
 
 先确定主要角色和一个核心任务，再决定从哪里开始、怎样识别例外、如何恢复或确认结果。截图只用来说明设计选择。真实菜单、权限、业务字段、阈值和处理结果由产品与业务规则确定。

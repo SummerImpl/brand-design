@@ -14,6 +14,9 @@ MAXTECH  /  Console 产品设计系统
 第 2 页查看配色角色。第 11、12、19 页先找低于预算的周期，再到第 13 页核对原始读数和口径。第 20 页按角色、任务、异常和返回路径检查闭环。异常演示可直接打开 ../MAXTECH-States/MAXTECH-States.html。
 页面均为示例。跨模块规则以 standards/brand-spec.md 与 standards/MAXTECH-design-tokens.json 为准。
 
+交互方式选型
+先看 standards/MAXTECH-Interaction.pdf 或 standards/interaction-patterns.md，再对照画板 08–10。第 1 页选容器，第 2 页查业务场景，第 3 页查尺寸，第 4 页看关闭与返回，第 5 页检查提交结果和异常。
+
 建议评审路径
 第 14 页工作台 → 第 5 页物流运单 → 第 8 页新建、第 9 页详情或第 10 页批量编辑。
 第 11 页月度看板 → 第 12 页季度看板 → 第 13 页指标口径 → 第 19 页深色示例。
