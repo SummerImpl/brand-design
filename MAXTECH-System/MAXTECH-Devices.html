@@ -22,13 +22,14 @@ button,select{cursor:pointer}
 .tools :focus-visible{outline-color:#74b9ff}
 #info{font-size:13px;color:#e3ecff}
 #stage{flex:1;overflow:auto;display:flex;min-height:400px;align-items:stretch}
-#space{flex:none;display:flex;flex-direction:column;min-width:0;margin-inline:auto;background:var(--pale);font-size:var(--type);line-height:var(--leading);--target:var(--control)}
+/* 业务工作区统一管理外边距，安全区不再由分页重复扣除。 */
+#space{--cip-content-top-gap:var(--start);--cip-content-bottom-gap:var(--cip-content-top-gap);--cip-page-inset:var(--inset);--cip-section-gap:var(--section);--cip-safe-bottom:env(safe-area-inset-bottom, 0px);padding-bottom:var(--cip-safe-bottom);flex:none;display:flex;flex-direction:column;min-width:0;margin-inline:auto;background:var(--pale);font-size:var(--type);line-height:var(--leading);--target:var(--control)}
 #space:not([data-kind=desktop]){--target:48px}
 .mast{display:flex;align-items:center;gap:16px;min-height:var(--top);padding-inline:var(--inset);border-bottom:1px solid var(--edge);background:#fff;color:var(--muted)}
 .mast img{margin-right:10px}
 .mast h1{font-size:var(--navFont);color:var(--ink);line-height:1.4;font-weight:600}
 .sample{margin-left:auto;font-size:13px}
-.panel{margin:var(--inset);margin-top:var(--start);padding:0 var(--panel);background:white;border:1px solid var(--edge);border-radius:10px;display:flex;flex-direction:column;min-height:0;flex:1}
+.panel{margin:var(--cip-content-top-gap) var(--cip-page-inset) var(--cip-content-bottom-gap);padding:0 var(--panel);background:white;border:1px solid var(--edge);border-radius:10px;display:flex;flex-direction:column;min-height:0;flex:1}
 #filters,#filters label,.actions,.numbers,.pager,#pages{display:flex;gap:8px;align-items:center}
 #filters{gap:var(--gap);padding-block:var(--filter);border-bottom:1px solid var(--edge)}
 #filters label{font-weight:500;min-width:0}
@@ -65,7 +66,7 @@ tbody tr:hover{background:#f6f9ff}
 .warn{color:#934b10;background:#fff1dd}
 .good{color:#106b4e;background:#e5f6ee}
 #empty{text-align:center;padding:32px;color:var(--muted)}
-.pager{justify-content:flex-end;gap:16px;min-height:var(--pager);border-top:1px solid var(--edge);flex-wrap:wrap;color:var(--muted);padding-bottom:env(safe-area-inset-bottom);flex:none}
+.pager{justify-content:flex-end;gap:16px;min-height:var(--pager);border-top:1px solid var(--edge);flex-wrap:wrap;color:var(--muted);flex:none}
 .numbers,#pages{gap:4px}
 #space .numbers button{color:var(--ink)}
 #space .numbers button:disabled{color:#8492a6}
@@ -89,15 +90,15 @@ dialog form{text-align:right}
 [data-kind=tablet] .numbers,[data-kind=tablet] #pages{gap:8px}
 [data-kind=phone] .mast{gap:10px}
 [data-kind=phone] .mast img{width:132px;margin:0}
-[data-kind=phone] .panel{border:0;background:none;margin:0;padding:0}
+[data-kind=phone] .panel{border:0;background:none;margin-inline:0;padding:0}
 [data-kind=phone] #filters{display:grid;grid-template-columns:1fr auto;gap:8px var(--gap);background:white;padding:var(--filter) var(--inset)}
 [data-kind=phone] #filters label{width:100%;max-width:none}
 [data-kind=phone] .query{grid-column:1/-1}
 [data-kind=phone] #filters button span{padding-inline:12px}
-[data-kind=phone] #cards{display:grid;gap:var(--section);padding:var(--start) var(--inset)}
+[data-kind=phone] #cards{display:grid;gap:var(--cip-section-gap);padding:var(--cip-section-gap) var(--cip-page-inset)}
 article{border:1px solid var(--edge);border-radius:10px;background:white;padding:var(--panel);padding-bottom:calc(var(--panel) - 6px);font-size:var(--bodyFont);line-height:1.5;overflow-wrap:anywhere}
 article h2{font-size:inherit;line-height:1.5;font-weight:600;margin-bottom:6px}
-article p{color:var(--muted);font-size:calc(var(--bodyFont) - 1px)}
+article p{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:var(--gap);color:var(--muted);font-size:calc(var(--bodyFont) - 1px)}
 article footer{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:4px}
 [data-kind=phone] .pager{padding-inline:var(--inset);background:white;gap:0 12px}
 [data-kind=phone] .numbers{gap:8px}
@@ -117,7 +118,6 @@ article footer{display:flex;align-items:center;justify-content:space-between;gap
 [data-kind=tablet] .pager{gap:12px}
 [data-kind=tablet] .sizes{width:114px}
 [data-kind=tablet] .pager{font-size:var(--type)}
-[data-kind=phone] .pager{padding-bottom:env(safe-area-inset-bottom)}
 @media(max-width:359px){[data-kind=phone] #filters{grid-template-columns:1fr auto;gap:8px}[data-kind=phone] #filters button span{padding-inline:8px}}
 @media(max-width:305px){[data-kind=phone] #filters{grid-template-columns:1fr}}
 [data-kind=phone] .numbers{flex:none}
@@ -321,7 +321,7 @@ article footer{display:flex;align-items:center;justify-content:space-between;gap
       "icon": 22,
       "strip": 56,
       "innerTab": 56,
-      "inset": 20,
+      "inset": 24,
       "panel": 20,
       "filter": 16,
       "gap": 20,
@@ -363,7 +363,7 @@ article footer{display:flex;align-items:center;justify-content:space-between;gap
       "bodyFont": 14,
       "pager": 56,
       "dialog": 16,
-      "section": 8,
+      "section": 12,
       "start": 8,
       "navFont": 16,
       "target": 48
@@ -386,7 +386,7 @@ article footer{display:flex;align-items:center;justify-content:space-between;gap
       "bodyFont": 15,
       "pager": 64,
       "dialog": 20,
-      "section": 12,
+      "section": 16,
       "start": 12,
       "navFont": 17,
       "target": 48
@@ -397,7 +397,7 @@ article footer{display:flex;align-items:center;justify-content:space-between;gap
       "item": 56,
       "icon": 22,
       "innerTab": 56,
-      "inset": 20,
+      "inset": 24,
       "panel": 16,
       "filter": 16,
       "gap": 16,
@@ -409,7 +409,7 @@ article footer{display:flex;align-items:center;justify-content:space-between;gap
       "bodyFont": 16,
       "pager": 72,
       "dialog": 24,
-      "section": 16,
+      "section": 20,
       "start": 16,
       "navFont": 18,
       "target": 48
@@ -679,7 +679,9 @@ function show(page){
   if(kind==='phone'){
    const card=make('article'),foot=make('footer');
    foot.append(status,detail);
-   card.append(make('h2',row[0]),make('p',row[5]+'　·　'+row[3]+'　·　'+row[6]+' 件'),foot);
+   const summary=make('p');
+   summary.append(make('span',row[5]),make('span',row[3]),make('span',row[6]+'\u00a0件'));
+   card.append(make('h2',row[0]),summary,foot);
    $('cards').append(card);
   }else{
    const tr=body.insertRow();

@@ -176,7 +176,8 @@
       "dialogInset": 20,
       "fieldGap": 16,
       "formRowGap": 16,
-      "contentTopGap": 12
+      "contentTopGap": 12,
+      "contentBottomGap": 12
     },
     "control": {
       "fontSize": 14,
@@ -229,7 +230,8 @@
       "对象名称",
       "弹窗与抽屉标题",
       "窄屏唯一定位信息"
-    ]
+    ],
+    "brandFooter": false
   },
   "pagination": {
     "placement": "bottom-end",
@@ -290,7 +292,7 @@
       "icon": "菜单图标尺寸",
       "strip": "页面标签栏高度",
       "innerTab": "业务标签栏高度",
-      "inset": "页面内边距",
+      "inset": "页面左右留白",
       "panel": "面板内边距",
       "filter": "筛选区上下留白",
       "gap": "字段水平间距",
@@ -304,7 +306,7 @@
       "pager": "分页栏高度",
       "dialog": "弹窗与抽屉内边距",
       "section": "区块间距",
-      "start": "内容顶部留白",
+      "start": "页面上下留白",
       "cellX": "表格单元格左右留白",
       "cellY": "表格单元格上下留白",
       "navFont": "菜单字号",
@@ -482,7 +484,7 @@
         "icon": 22,
         "strip": 56,
         "innerTab": 56,
-        "inset": 20,
+        "inset": 24,
         "panel": 20,
         "filter": 16,
         "gap": 20,
@@ -524,7 +526,7 @@
         "bodyFont": 14,
         "pager": 56,
         "dialog": 16,
-        "section": 8,
+        "section": 12,
         "start": 8,
         "navFont": 16,
         "target": 48
@@ -547,7 +549,7 @@
         "bodyFont": 15,
         "pager": 64,
         "dialog": 20,
-        "section": 12,
+        "section": 16,
         "start": 12,
         "navFont": 17,
         "target": 48
@@ -558,7 +560,7 @@
         "item": 56,
         "icon": 22,
         "innerTab": 56,
-        "inset": 20,
+        "inset": 24,
         "panel": 16,
         "filter": 16,
         "gap": 16,
@@ -570,11 +572,20 @@
         "bodyFont": 16,
         "pager": 72,
         "dialog": 24,
-        "section": 16,
+        "section": 20,
         "start": 16,
         "navFont": 18,
         "target": 48
       }
+    },
+    "pageLayout": {
+      "scope": "登录后业务页",
+      "verticalGap": "start",
+      "horizontalGap": "inset",
+      "sectionGap": "section",
+      "reserveBrandFooter": false,
+      "safeAreaBottom": "env(safe-area-inset-bottom, 0px)",
+      "description": "上下使用同一档位值，底部安全区只在页面容器加一次。表体使用剩余高度，分页和底部操作独立保留。"
     }
   }
 }
